@@ -1,0 +1,7 @@
+.navbar-brand img{
+    max-height: 40px;
+    margin-right: 15px;
+}
+.carousel-item img{
+    max-height: 90vh;
+}
